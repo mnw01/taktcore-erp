@@ -5,12 +5,5 @@ app_description = "Taktcore custom app for ERPNext - mattress factory quality ch
 app_email = "hello@taktcore.com"
 app_license = "mit"
 
-# 在首页（/desk）显示 Taktcore ERP 大图标
-app_home = "/desk/mattress-quality-check"
-add_to_apps_screen = [
-    {
-        "name": app_name,
-        "title": app_title,
-        "route": app_home,
-    }
-]
+# 把界面上的 ERPNext 名称和图标换成 Taktcore ERP（只改显示，不改 ERPNext 本身）
+extend_bootinfo = ["taktcore_erp.branding.extend_bootinfo"]
