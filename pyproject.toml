@@ -1,0 +1,16 @@
+[project]
+name = "taktcore_erp"
+authors = [
+    { name = "Nianwei Ma", email = "manianwei@gmail.com" }
+]
+description = "Taktcore custom app for ERPNext - mattress factory quality checks"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0,<17.0.0"
