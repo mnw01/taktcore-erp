@@ -1,6 +1,6 @@
 app_name = "taktcore_erp"
 app_title = "Taktcore ERP"
-app_publisher = "Nianwei Ma"
+app_publisher = "Taktcore"
 app_description = "Taktcore custom app for ERPNext - mattress factory quality checks"
 app_email = "manianwei@gmail.com"
 app_license = "mit"

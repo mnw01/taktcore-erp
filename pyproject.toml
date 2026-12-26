@@ -1,7 +1,7 @@
 [project]
 name = "taktcore_erp"
 authors = [
-    { name = "Nianwei Ma", email = "manianwei@gmail.com" }
+    { name = "Taktcore", email = "manianwei@gmail.com" }
 ]
 description = "Taktcore custom app for ERPNext - mattress factory quality checks"
 requires-python = ">=3.10"

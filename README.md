@@ -1,6 +1,6 @@
 # Taktcore ERP
 
-马年伟的 ERPNext 自定义应用，挂在官方 ERPNext v16 上面跑，不改核心代码。
+Taktcore 的 ERPNext 自定义应用，挂在官方 ERPNext v16 上面跑，不改核心代码。
 第一个功能：床垫品质检验单（Mattress Quality Check）。
 
 ## 本地 Docker 里安装（配合 pwd.yml）
